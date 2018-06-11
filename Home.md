@@ -1,5 +1,7 @@
 Welcome to the PaperMarioBattleSystem wiki! Here's where you can find a brief outline of the system's core components and how it works.
 
+_This wiki is currently a WIP. This message will be removed once it's done._
+
 ## BattleManager
 The BattleManager is the core of the battle system and puts everything together. It contains all the BattleEntities in battle and facilitates handling the battle by determining who goes next based on the information it has. You can obtain a lot of information from it, including all BattleEntities of a certain type (Ex. Player, Enemy), how many BattleEntities are in battle, and more. **BattleManagerUtils** is a set of helper methods to obtain even more information.
 
