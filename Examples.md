@@ -24,7 +24,7 @@ The BattleManager will switch to the starting Phase and is usable immediately.
 
 `battleManager.Update();`
 
-This will update all BattleEntities in battle and let the battle progress. At this point, everything will be handled within the BattleEntities.
+This will update all BattleEntities in battle and let the battle progress. At this point, the main battle flow will be handled within the BattleEntities through the BattleManager's `TurnStart` and `TurnEnd` methods.
 
 5. When finished with the BattleManager, call CleanUp
 
