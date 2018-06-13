@@ -7,3 +7,4 @@ This page lists improvements that can be made to PMBS. There is no roadmap, so t
 * Making some way to separate the battle system itself from core game components, such as the SpriteRenderer, which is used for rendering
   * This would make it easier to add PMBS to different types of projects
 * A type of animation that better supports Pokeys and more complex animations (Ex. skeletal animations)
+* Better methods of unit testing the damage formula
