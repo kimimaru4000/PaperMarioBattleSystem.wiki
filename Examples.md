@@ -8,7 +8,7 @@ For keeping these examples concise, presume that most values and references show
 
 `BattleManager battleManager = new BattleManager();`
 
-2. Call Initialize on the BattleManager with the battle properties, Mario and Partner references, and a list of initial BattleEntities you wish to add to battle. For brevity, presume the values shown and passed in are instantiated elsewhere.
+2. Call Initialize on the BattleManager with the battle properties, Mario and Partner references, and a list of initial BattleEntities you wish to add to battle.
 
 `battleManager.Initialize(battleProperties, mario, partner, enemyList);`
 
