@@ -11,3 +11,4 @@ This page lists improvements that can be made to PMBS. There is no roadmap at th
   * This would make it easier to add PMBS to different types of projects
 * A type of animation that better supports Pokeys and more complex animations (Ex. skeletal animations)
 * Better methods of unit testing the damage formula and other features
+* Improving the BattleEventManager so Battle Events don't conflict as often.
