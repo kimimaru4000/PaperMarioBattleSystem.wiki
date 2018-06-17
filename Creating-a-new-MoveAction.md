@@ -1,0 +1,1 @@
+This example will illustrate how to create a new MoveAction that a BattleEntity can use.
