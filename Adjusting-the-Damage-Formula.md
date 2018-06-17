@@ -1,0 +1,1 @@
+This example will illustrate a simple way to adjust the damage formula. We're going to insert a new step that doubles the damage a BattleEntity takes when Frozen.
