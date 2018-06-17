@@ -13,7 +13,7 @@ private class VictimFrozenStep : DamageCalcStep
 
 We need to check if the BattleEntity being attacked, known as the victim, has the Frozen status. However, that's not all: the Frozen status may also be Effects suppressed, meaning that while the BattleEntity has the status, it isn't currently affected by it (in this case, unable to move). Therefore, we want to double the damage the BattleEntity takes only when it's being affected by Frozen.
 
-`DamageCalcSteps` past the `InitStep` can access the victim of the interaction with `StepResult.VictimResult.Entity`. In addition, a BattleEntity's `EntityProperties` field handles all statuses on the BattleEntity and can provide us with the information we need. With this in hand, we can now do the checks we require:
+`DamageCalcSteps` past the `InitStep` can access the victim of the interaction with `StepResult.VictimResult.Entity`. In addition, a BattleEntity's `EntityProperties` field handles all statuses on the BattleEntity and can provide us with the information we need. With these in hand, we can do the checks we require:
 
 ```
 private class VictimFrozenStep : DamageCalcStep
