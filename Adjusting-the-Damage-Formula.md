@@ -54,7 +54,7 @@ private class VictimFrozenStep : DamageCalcStep
 
 Great! Now we simply need to insert our new damage step into the current damage formula. A fitting place would be before the result of a Guard or Superguard, which is handled in the `VictimDefensiveStep`.
 
-One way is to get the index of the step we want with `Interactions.GetDamageStepIndex<T>()` and insert our new step at that index. If we call that on the `VictimDefensiveStep` in the default damage formula, we'll see that it's located at index 6. If we insert it at index 6, we'll be good to go:
+One way is to get the index of the step we want with `Interactions.GetDamageStepIndex<T>()` and insert our new step at that index. If we call that on the `VictimDefensiveStep` in the default damage formula, we'll see that it's located at index 6. If we insert it at this index, we'll be good to go:
 
 ```
 int stepIndex = Interactions.GetDamageStepIndex<VictimDefensiveStep>();
