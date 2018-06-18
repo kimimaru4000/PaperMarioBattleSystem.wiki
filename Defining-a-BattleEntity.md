@@ -23,7 +23,7 @@ Great, we defined its stats! Now let's tell the Bristle that it's Spiked. A Batt
 That's two off the list. Next we need to add a resistance to Fire damage. A BattleEntity has a set of `Resistances` to elemental damage that can reduce or negate the damage dealt from certain types of attacks. Add the following line in the constructor:
 `EntityProperties.AddResistance(Enumerations.Elements.Fire, new ResistanceHolder(ResistanceTypes.NoDamage, 0));`
 
-A `ResistanceType.NoDamage` tells the Bristle to take no damage at all from any Fire damage. If it were set to `Heal`, then the Bristle would actually heal instead upon taking Fire damage!
+A `ResistanceType.NoDamage` tells the Bristle to take no damage at all from any Fire damage. If it were set to `Heal`, then the Bristle would actually heal upon taking Fire damage!
 
 Lastly, we need to add an immunity to the Burn status. The BattleEntity's `StatusProperties` define its chance of being inflicted with a status, how many more (or fewer) turns that status would be afflicted for, and whether it has an immunity to the status. Add the following line in the constructor:
 `EntityProperties.AddStatusProperty(Enumerations.StatusTypes.Burn, new StatusPropertyHolder(0d, 0, 1));`
