@@ -13,3 +13,4 @@ This page lists improvements that can be made to PMBS. There is no roadmap at th
 * Better methods of unit testing the damage formula and other features
 * Improving the BattleEventManager so Battle Events don't conflict as often
 * First Strikes and Enemy First Strikes as options to start off battles
+* Implementing Merlee's spells
