@@ -20,7 +20,7 @@ public class Bristle : BattleEnemy
 Great, we defined its stats! Now let's tell the Bristle that it's Spiked. A BattleEntity's PhysicalAttributes help describe itself when dealing with interactions, so let's add the Spiked attribute in the constructor: 
 `EntityProperties.AddPhysAttribute(Enumerations.PhysicalAttributes.Spiked);`
 
-That's two off the list. Next we need to add a resistance to Fire damage. A BattleEntity has a set of `Resistances` to elemental damage that can reduce or negate the damage dealt from certain types of attacks. Add the following line in the constructor:
+That's two off the list; next we need to add a resistance to Fire damage. A BattleEntity has a set of `Resistances` to elemental damage that can reduce or negate the damage dealt from certain types of attacks. Add the following line in the constructor:
 `EntityProperties.AddResistance(Enumerations.Elements.Fire, new ResistanceHolder(ResistanceTypes.NoDamage, 0));`
 
 A `ResistanceType.NoDamage` tells the Bristle to take no damage at all from any Fire damage. If it were set to `Heal`, then the Bristle would actually heal upon taking Fire damage!
@@ -50,7 +50,7 @@ Add the following field to the Bristle class:
 
 `private StatusGlobals.PaybackHolder BristlePayback;`
 
-We are keeping it in a field for easy reference. Now let's define the Payback we want. `PaybackHolders` contain a lot of information, so this may seem overwhelming at first. To make the code less verbose, add `using static PaperMarioBattleSystem.Enumerations` and `using static PaperMarioBattleSystem.StatusGlobals` near the top of the file.
+We are keeping this in a field for easy reference; now let's define the Payback we want. `PaybackHolders` contain a lot of information, so this may seem overwhelming at first. To make the code less verbose, add `using static PaperMarioBattleSystem.Enumerations` and `using static PaperMarioBattleSystem.StatusGlobals` near the top of the file.
 
 ```
 BristlePayback = new PaybackHolder(PaybackTypes.Constant, PhysicalAttributes.Spiked, Elements.Sharp,
@@ -60,17 +60,17 @@ BristlePayback = new PaybackHolder(PaybackTypes.Constant, PhysicalAttributes.Spi
 ```
 
 Let's break this down by parameter:
-1. PaybackTypes describes the damage dealt when something attacks the Bristle. `Constant` indicates that the damage dealt will always be the same, similar to how Mario always takes 1 damage when jumping on a Spiked Goomba.
-2. This is the PhysicalAttribute the Payback takes effect on. We already defined Spiked for the Bristle, so this works out nicely.
-3. The type of elemental damage to deal to the attacker. Since the Bristle has spikes, it's fitting to deal Sharp damage.
-4. A set of ContactTypes the Payback takes effect on. As the Bristle has spikes on the top and side, moves with `TopDirect` and `SideDirect` contact will activate the Payback. `Latch` is another type that indicates a simple touch (Ex. Ms. Mowz' kiss in Kiss Thief).
-5. A set of ContactProperties the Payback takes effect on. ContactProperties further describe how the contact is made. In this case, we want to activate the Payback when there is no special contact or if the attack was with a direct weapon, such as Mario's Hammer. If we added `Ranged` here, the Bristle would even be able to hurt BattleEntities attacking it from a distance!
+1. PaybackTypes describes the damage dealt when something attacks the Bristle. `Constant` indicates that the damage dealt is constant, just like how Mario always takes 1 damage when jumping on a Spiked Goomba.
+2. This is the PhysicalAttribute the Payback takes effect on. We already defined that the Bristle is Spiked, so we have what we need in this regard.
+3. The type of elemental damage to deal to the attacker. Since the Bristle has spikes, it's fitting to deal Sharp damage, though it can be any other type we want.
+4. A set of ContactTypes the Payback takes effect on. As the Bristle has spikes on the top and side, moves with `TopDirect` or `SideDirect` contact, such as Jump or Lip Lock, will activate the Payback. `Latch` is another type that indicates a simple direct touch (Ex. Ms. Mowz' kiss in Kiss Thief).
+5. A set of ContactProperties the Payback takes effect on. ContactProperties further describe how the contact is made. In this case, we want to activate the Payback when there is no special contact or if the attack was with a direct weapon, such as Mario's Hammer. If we added `Ranged` here, the Bristle would even be able to hurt BattleEntities attacking it from a distance with a projectile!
 6. `ContactResult.Failure` indicates that damage will be dealt only to the attacker and not to the Bristle when this Payback takes effect. Equate it to what happens when Mario jumps on a Spiked Goomba.
-7. This is the `ContactResult` when a BattleEntity with the same PhysicalAttribute attacks this one. In this case, if a Spiked BattleEntity attacked the Bristle, `ContactResult.Failure` would be returned. For reference, this value will often be `ContactResult.Success` for Electrified enemies, as Electrified enemies can attack one another without taking damage.
+7. This is the `ContactResult` when a BattleEntity with the same PhysicalAttribute attacks this one. In this case, if another Spiked BattleEntity, such as a Spiked Goomba, attacked the Bristle, the Spiked Goomba would get hurt and the Bristle would not take damage. For reference, this value will often be `ContactResult.Success` for Electrified enemies, as Electrified enemies generally can attack one another without taking damage in the PM games.
 8. This is the amount of additional damage the Payback will deal. Since we specified `PaybackTypes.Constant`, 1 damage will be dealt to those attacking the Bristle.
-9. This is a set of Status Effects to inflict upon taking Payback damage. For example, Poison Puffs inflict the Poison status with their Payback damage.
+9. This is a set of Status Effects to inflict upon the attacker when receiving Payback damage. For example, Poison Puffs inflict the Poison status with their Payback damage. Bristles don't inflict any statuses with their Payback.
 
-Nice, our Payback is defined! With that complete, we can add our Payback to the Bristle:
+Nice, our Payback is defined! With that complete, we can add it to the Bristle:
 `EntityProperties.AddPayback(BristlePayback);`
 
 Start up the battle again and notice that Mario will now take damage from a Jump or Hammer attack against the Bristle, and all in under 20 lines of code! Here is our final Bristle class:
