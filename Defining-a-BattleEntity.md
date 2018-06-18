@@ -1,5 +1,3 @@
-_WIP_
-
 In this example, we'll define a [Bristle](https://www.mariowiki.com/Bristle) from Paper Mario: The Thousand-Year Door. **For brevity, we will assume that all animations are already defined.** A Bristle has the following surface-level properties:
 
 * Bristles are at Level 16 with 2 HP and 4 Defense
