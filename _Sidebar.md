@@ -5,5 +5,5 @@
 * [Examples](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Examples)
   * [Setting up the BattleManager](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Setting-up-the-BattleManager)
   * [Defining a BattleEntity](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Defining-a-BattleEntity)
-  * [Creating a new move](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Creating-a-new-MoveAction)
+  * [Creating a new MoveAction](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Creating-a-new-MoveAction)
   * [Adjusting the Damage Formula](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Adjusting-the-Damage-Formula)
