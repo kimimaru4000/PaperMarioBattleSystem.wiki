@@ -1,5 +1,6 @@
 * [Home](https://github.com/tdeeb/PaperMarioBattleSystem/wiki)
 * [Documentation](https://tdeeb.github.io/PaperMarioBattleSystem/api/index.html)
+* [Config Information](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Config-Information)
 * [Improvements](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Improvements)
 * [Examples](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Examples)
   * [Setting up the BattleManager](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Setting-up-the-BattleManager)
