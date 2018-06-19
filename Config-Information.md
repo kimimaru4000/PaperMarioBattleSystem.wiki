@@ -11,7 +11,7 @@ The root Battle node has the following children nodes which have their own sets 
   * Runnable - bool
 * BattleEntity
   * Type - string; name of the BattleEntity Type. "Mario" to set Mario's information
-  * Constructor parameters (names vary)
+  * Constructor parameters (names and types vary)
   * HP - int
   * FP - int
   * Attack - int
@@ -26,10 +26,10 @@ BattleEntity nodes have the following children nodes with the following attribut
 
 * Item
   * Type - string; name of the Item Type
-  * Constructor parameters (names vary)
+  * Constructor parameters (names and types vary)
 * Badge
   * Type - string; name of the Badge Type
-  * Constructor parameters (names vary)
+  * Constructor parameters (names and types vary)
 
 For Mario and Partners, the items and Badges will be added to the Inventory, and the Badges will be equipped to the respective character. As Enemies can hold only one Item or Badge, the last one defined will be the one that is held.
 
