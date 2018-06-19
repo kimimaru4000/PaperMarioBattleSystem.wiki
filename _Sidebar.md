@@ -7,3 +7,4 @@
   * [Defining a BattleEntity](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Defining-a-BattleEntity)
   * [Creating a new MoveAction](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Creating-a-new-MoveAction)
   * [Adjusting the Damage Formula](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Adjusting-the-Damage-Formula)
+  * [Modifying a WingedBehavior](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Modifying-a-WingedBehavior)
