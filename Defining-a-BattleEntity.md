@@ -73,7 +73,7 @@ Let's break this down by parameter:
 Nice, our Payback is defined! With that complete, we can add it to the Bristle:
 `EntityProperties.AddPayback(BristlePayback);`
 
-Start up the battle again and notice that Mario will now take damage from a Jump or Hammer attack against the Bristle, and all in under 20 lines of code! Here is our final Bristle class:
+Start up the battle again and notice that Mario will now take damage from a Jump or Hammer attack against the Bristle, and all by simply defining some properties! Here is our final Bristle class:
 
 ```
 public class Bristle : BattleEnemy
