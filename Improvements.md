@@ -15,4 +15,5 @@ This page lists improvements that can be made to PMBS. There is no roadmap at th
 * First Strikes and Enemy First Strikes as options to start off battles
 * Implementing Merlee's spells
 * Improving how an ItemAction's properties are set by not requiring so many interface type casts
-* Providing a means to create a deep, identical copy of a BattleEntity. This would allow us to easily replace winged BattleEntities with their grounded counterparts (Ex. A Paragoomba with a Goomba) instead of adding special handling for the winged versions to act like the grounded ones
+* Providing a means to create a deep, identical copy of a BattleEntity
+  * This would allow us to easily replace winged BattleEntities with their grounded counterparts (Ex. A Paragoomba with a Goomba) instead of adding special handling for the winged versions to act like the grounded ones
