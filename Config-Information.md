@@ -1,6 +1,6 @@
 You can configure the initial battle in PMBS to your liking with an XML config file named **PMBSConfig.xml**. PMBS looks for this file in either the executable's directory or the root of the **Content** folder. This config file is not necessary for PMBS to run; if the config can't be loaded, a default battle is initialized.
 
-**At any time, you can reload the battle from the config file by pressing `Left Ctrl + R` after enabling debug features with `Left Ctrl + D`.** This allows you to make changes to the config and test them without having to exit the game.
+**At any time, you can reload the battle from the config file by pressing `LeftCtrl + R` after enabling debug features with `LeftCtrl + D`.** This allows you to make changes to the config and test them without having to exit the game.
 
 The battle's configuration settings are within a root **Battle** node. **The config is not case-sensitive**, meaning a node named "battle" will work as well.
 
