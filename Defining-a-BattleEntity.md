@@ -23,9 +23,9 @@ Great, we defined its stats! Now let's tell the Bristle that it's Spiked. A Batt
 That's two off the list; next we need to add a resistance to Fire damage. A BattleEntity has a set of `Resistances` to elemental damage that can reduce or negate the damage dealt from certain types of attacks. Add the following line in the constructor:
 `EntityProperties.AddResistance(Enumerations.Elements.Fire, new ResistanceHolder(ResistanceTypes.NoDamage, 0));`
 
-A `ResistanceType.NoDamage` tells the Bristle to take no damage at all from any Fire damage. If it were set to `Heal`, then the Bristle would actually heal upon taking Fire damage!
+`ResistanceType.NoDamage` tells the Bristle to take no damage at all from any Fire damage. If it were set to `Heal`, then the Bristle would actually heal upon taking Fire damage!
 
-Lastly, we need to add an immunity to the Burn status. The BattleEntity's `StatusProperties` define its chance of being inflicted with a status, how many more (or fewer) turns that status would be afflicted for, and whether it has an immunity to the status. Add the following line in the constructor:
+Lastly, we need to add an immunity to the Burn status. The BattleEntity's `StatusProperties` define its chance of being afflicted with a status, how many more (or fewer) turns that status would be afflicted for, and whether it has an immunity to the status. Add the following line in the constructor:
 `EntityProperties.AddStatusProperty(Enumerations.StatusTypes.Burn, new StatusPropertyHolder(0d, 0, 1));`
 
 The immunity value in a `StatusPropertyHolder` is the last value in the constructor and is an integer. Anything above 0 means the BattleEntity is immune to the status in question. The value is an integer because there are several sources of granting status immunities: the Allergic status and Feeling Fine badge are two examples.
@@ -95,3 +95,5 @@ public class Bristle : BattleEnemy
     }
 }
 ```
+
+This covers the basics of creating a BattleEntity in PMBS. We can do more by adjusting the Payback when the Bristle is inflicted with statuses so that Mario can safely Hammer it, but that won't be covered here.
