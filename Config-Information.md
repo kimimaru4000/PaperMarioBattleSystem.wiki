@@ -59,7 +59,7 @@ Our config would look like this:
     <Item Type="VoltShroom"></Item>
     <Item Type="LuckyStar"></Item>
   </BattleEntity>
-  <BattleEntity Type="Goombario" HP="37" FP="8" Defense="2" Boots="2">
+  <BattleEntity Type="Goombario">
     <Badge Type="QuickChangeBadge"></Badge>
   </BattleEntity>
   <BattleEntity Type="Gulpit">
