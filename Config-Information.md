@@ -16,9 +16,9 @@ The root Battle node has the following children nodes which have their own sets 
   * FP - int
   * Attack - int
   * Defense - int
-  * Rank (Partner-exclusive) - int
-  * Boots (Mario-exclusive) - int
-  * Hammer (Mario-exclusive) - int
+  * Rank (Partner-exclusive) - int (range: 1-3)
+  * Boots (Mario-exclusive) - int (range: 1-3)
+  * Hammer (Mario-exclusive) - int (range: 1-3)
   * SP (Mario-exclusive) - int
 
 Stat information for BattleEntities is optional; for excluded stats, it will use the default value of that stat that the BattleEntity has (Ex. 1 Defense for Koopa Troopas, Normal boots for Mario).
