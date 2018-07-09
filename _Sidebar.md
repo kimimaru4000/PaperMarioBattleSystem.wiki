@@ -8,3 +8,4 @@
   * [Creating a new MoveAction](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Creating-a-new-MoveAction)
   * [Adjusting the Damage Formula](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Adjusting-the-Damage-Formula)
   * [Modifying a WingedBehavior](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Modifying-a-WingedBehavior)
+  * [Allow Gulpits to spit Bobbery Bombs](https://github.com/tdeeb/PaperMarioBattleSystem/wiki/Allow-Gulpits-to-spit-Bobbery-Bombs)
