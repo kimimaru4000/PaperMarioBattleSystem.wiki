@@ -12,7 +12,6 @@ This page lists improvements that can be made to PMBS. There is no roadmap at th
 * A type of animation that better supports Pokeys and more complex animations (Ex. skeletal animations)
 * Better methods of unit testing the damage formula and other features
 * Improving the BattleEventManager so Battle Events don't conflict as often
-* First Strikes and Enemy First Strikes as options to start off battles
 * Implementing Merlee's spells
 * Improving how an ItemAction's properties are set by not requiring so many interface type casts
 * Providing a means to create a deep, identical copy of a BattleEntity
