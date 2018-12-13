@@ -52,7 +52,7 @@ Next, we should mention that Hold Fast does not use up a charge a BattleEntity h
 
 `MoveInfo.UsesCharge = false;`
 
-Lastly, let's tell the move which heights to affect. Moves such as Hammer can only affected Grounded BattleEntities; if there are no BattleEntities that the move affects, it will be disabled in the menu. Hold Fast should be able to affect the user no matter what, so simply set the `HeightsAffected` array to null to indicate this.
+Lastly, let's tell the move which heights to affect. Moves such as Hammer can only affect Grounded BattleEntities; if there are no BattleEntities that the move affects, it will be disabled in the menu. Hold Fast should be able to affect the user no matter what, so simply set the `HeightsAffected` array to null to indicate this.
 
 `MoveInfo.HeightsAffected = null;`
 
