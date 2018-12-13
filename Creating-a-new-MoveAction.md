@@ -32,7 +32,7 @@ Next we should state its resource type and cost. Hold Fast costs 4 FP to use.
 MoveInfo.ResourceType = MoveResourceTypes.FP;
 MoveInfo.ResourceCost = 4;
 ```
-While every MoveAction has a resource cost associated with it, they can choose whether show it or not. This is useful for certain MoveActions that it doesn't make sense to show for, such as changing partners, or moves that cost nothing to use, like Focus. In this case, we want to show the resource cost, which we can do through the `CostDisplayType`.
+While every MoveAction has a resource cost associated with it, they can choose whether to show it or not. This is useful for certain MoveActions that it doesn't make sense to show for, such as changing partners, or moves that cost nothing to use, like Focus. In this case, we want to show the resource cost, which we can do through the `CostDisplayType`.
 
 `MoveInfo.CostDisplayType = CostDisplayTypes.Shown;`
 
